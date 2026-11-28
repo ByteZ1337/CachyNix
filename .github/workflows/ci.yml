@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  locks:
+    name: Locks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ByteZ1337/renovate/actions/verify-actions-lock@v1.0.0
+
+      - uses: ByteZ1337/renovate/actions/verify-flake-lock@v1.0.0
+
+  script:
+    name: Check update.nu
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ByteZ1337/setup-mise@v1.0.0
+        with:
+          version: v2026.11.14
+          sha256: fdf945a962cd4a3217f8f6bc8d6bbbbd1c600d0b252cbd05f87652887e020baa
+
+      - name: Check update.nu parses with locked nushell
+        run: |
+          set -euo pipefail
+          MISE_SAFE=1 mise install --locked aqua:nushell/nushell
+          nu_bin="$(MISE_SAFE=1 mise which nu)"
+          "$nu_bin" --no-config-file -c 'use update.nu'
