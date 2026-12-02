@@ -9,13 +9,13 @@ workflows:
         - 'wimpysworld/nothing-but-nix@v10'
     '.github/workflows/bump.yml':
         - 'actions/checkout@v7.0.1'
-        - 'bytez1337/renovate@v1.0.0'
+        - 'bytez1337/renovate@v1.1.0'
         - 'bytez1337/setup-mise@v1.0.0'
         - 'determinatesystems/determinate-nix-action@v3.24.3'
         - 'wimpysworld/nothing-but-nix@v10'
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'bytez1337/renovate@v1.0.0'
+        - 'bytez1337/renovate@v1.1.0'
         - 'bytez1337/setup-mise@v1.0.0'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -23,13 +23,14 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'bytez1337/renovate@v1.0.0':
-        ref: 'v1.0.0'
-        commit: 'sha1-36989da414a91511163f61e5dfbf9ec5bc4940b0'
+    'bytez1337/renovate@v1.1.0':
+        ref: 'v1.1.0'
+        commit: 'sha1-ffb28b2762ffc6d3c31a1ffbd6ba09d46ad82f32'
         owner_id: 42820438
         repo_id: 1467135793
         uses:
             - 'bytez1337/setup-mise@v1.0.0'
+            - 'determinatesystems/determinate-nix-action@v3.24.3'
     'bytez1337/setup-mise@v1.0.0':
         ref: 'v1.0.0'
         commit: 'sha1-513e1af539fb69d1d215e26495bffc8522f68341'

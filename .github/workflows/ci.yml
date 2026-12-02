@@ -17,9 +17,9 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: ByteZ1337/renovate/actions/verify-actions-lock@v1.0.0
+      - uses: ByteZ1337/renovate/actions/verify-actions-lock@v1.1.0
 
-      - uses: ByteZ1337/renovate/actions/verify-flake-lock@v1.0.0
+      - uses: ByteZ1337/renovate/actions/verify-flake-lock@v1.1.0
 
   script:
     name: Check update.nu

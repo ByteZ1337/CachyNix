@@ -88,7 +88,7 @@ jobs:
       - run: nix flake check
         if: steps.diff.outputs.changed == 'true'
 
-      - uses: ByteZ1337/renovate/actions/verify-flake-lock@v1.0.0
+      - uses: ByteZ1337/renovate/actions/verify-flake-lock@v1.1.0
         if: steps.diff.outputs.changed == 'true'
 
       - uses: ./.github/actions/build-push
