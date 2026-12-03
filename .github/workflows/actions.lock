@@ -6,13 +6,13 @@ workflows:
     '.github/workflows/build.yml':
         - 'actions/checkout@v7.0.1'
         - 'determinatesystems/determinate-nix-action@v3.24.3'
-        - 'wimpysworld/nothing-but-nix@v10'
+        - 'wimpysworld/nothing-but-nix@v12'
     '.github/workflows/bump.yml':
         - 'actions/checkout@v7.0.1'
         - 'bytez1337/renovate@v1.1.0'
         - 'bytez1337/setup-mise@v1.0.0'
         - 'determinatesystems/determinate-nix-action@v3.24.3'
-        - 'wimpysworld/nothing-but-nix@v10'
+        - 'wimpysworld/nothing-but-nix@v12'
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
         - 'bytez1337/renovate@v1.1.0'
@@ -48,15 +48,15 @@ dependencies:
         commit: 'sha1-2559b44fed7d4fc978e8dd0e379661afb8b73590'
         owner_id: 80991770
         repo_id: 588678074
-    'srz-zumix/post-run-action@v3':
-        ref: 'v3'
+    'srz-zumix/post-run-action@42756f7452b9439d0365b7e087b2c364f54209c6':
+        ref: 'v3.0.2'
         commit: 'sha1-42756f7452b9439d0365b7e087b2c364f54209c6'
         owner_id: 1439172
         repo_id: 757239631
-    'wimpysworld/nothing-but-nix@v10':
-        ref: 'v10'
-        commit: 'sha1-687c797a730352432950c707ab493fcc951818d7'
+    'wimpysworld/nothing-but-nix@v12':
+        ref: 'v12'
+        commit: 'sha1-b2574ec1cf1462bee0a34de0fb6ff11ad3c43cb2'
         owner_id: 39407681
         repo_id: 982902962
         uses:
-            - 'srz-zumix/post-run-action@v3'
+            - 'srz-zumix/post-run-action@42756f7452b9439d0365b7e087b2c364f54209c6'
