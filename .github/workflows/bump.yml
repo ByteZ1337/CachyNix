@@ -59,7 +59,7 @@ jobs:
           $"changed=($changed)\n" | save --append $env.GITHUB_OUTPUT
           if $changed { git --no-pager diff versions.json }
 
-      - uses: wimpysworld/nothing-but-nix@v10
+      - uses: wimpysworld/nothing-but-nix@v12
         if: steps.diff.outputs.changed == 'true'
 
       - uses: DeterminateSystems/determinate-nix-action@v3.24.3
