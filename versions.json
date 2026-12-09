@@ -1,10 +1,10 @@
 {
   "latest": {
-    "version": "7.3.7-2",
-    "tarballHash": "sha256-SKwCKs8VnAwNbvmnmGjm/v3iDqp4sC79Ny1kYHxvjYY="
+    "version": "7.3.8-1",
+    "tarballHash": "sha256-ThROwOlDIqUKL7jWj+vvjdPJQO7l7iJQ4uT4O8/PE40="
   },
   "lts": {
-    "version": "6.18.66-1",
-    "tarballHash": "sha256-XFIrbph8E6W3wVWzunv1HQ1h8JAEAU8g/NS7y+FdfO8="
+    "version": "6.18.67-1",
+    "tarballHash": "sha256-yQVWGACIeKBwZG7S+a7s+ERE5N3zLs/aiu8u7J11jO8="
   }
 }
