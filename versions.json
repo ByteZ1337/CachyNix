@@ -1,7 +1,7 @@
 {
   "latest": {
-    "version": "7.3.10-1",
-    "tarballHash": "sha256-uJTB8nqGmPVnmi4rkvXLpUdL5SjUURJX9+Cdvvg9l4o="
+    "version": "7.4.0-1",
+    "tarballHash": "sha256-t+ktqMBxenjr7zWHpjqyhfe07hOx2BL63NSfgNbOPAQ="
   },
   "lts": {
     "version": "6.18.69-1",
