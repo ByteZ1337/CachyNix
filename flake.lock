@@ -3,11 +3,11 @@
     "cachyos-kernel": {
       "flake": false,
       "locked": {
-        "lastModified": 1797919738,
-        "narHash": "sha256-tcd2C0kQ0v1uJzlFQyedL1QK8J8QoXWewXpe5DnIRQI=",
+        "lastModified": 1798119782,
+        "narHash": "sha256-E+RP6z9qfr0dvxYlJWMSg5D9qAouF6Uci5PFllxz3G4=",
         "owner": "CachyOS",
         "repo": "linux-cachyos",
-        "rev": "22b77e2059d460eaeb9759f32b612a5ba2efc8cd",
+        "rev": "24673f8b02051128bcaa0fcfcc13f6dbb81edc36",
         "type": "github"
       },
       "original": {
