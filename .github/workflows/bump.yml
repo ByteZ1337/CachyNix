@@ -36,8 +36,8 @@ jobs:
 
       - uses: ByteZ1337/setup-mise@v1.0.0
         with:
-          version: v2026.11.14
-          sha256: fdf945a962cd4a3217f8f6bc8d6bbbbd1c600d0b252cbd05f87652887e020baa
+          version: v2026.12.18
+          sha256: b0b559cf0ec80c693c1d6b40475e0f21c5fdf48cca40c92fc2a47a90870cff38
 
       - name: Install nushell
         shell: bash
